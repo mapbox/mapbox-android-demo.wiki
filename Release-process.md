@@ -6,6 +6,8 @@
 
 ### 2. Build
 
+Run `tx pull -a` at any time to fetch new Transifex string translations and check them into this repository.
+
 Run the `publish` Bitrise workflow on `master`. This will:
  * create a signed apk of the MapboxAndroidDemo module
  * upload it to Google Play Beta channel
