@@ -8,4 +8,4 @@ Follow these steps to release a new version of Mapbox Demo on Google Play.
 
 
 
-> \* = version code used by ci = number of tags on master
+> \* = version code used by ci equals amount of tags on master
